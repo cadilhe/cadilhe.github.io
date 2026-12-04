@@ -21,7 +21,7 @@ export class ProjectsComponent {
     },
     {
       title: 'Azimuth Base',
-      description: 'Operação Completa para Escolas Náuticas, Despachantes e Marinas.',
+      description: 'Plataforma de gestão institucional para Escolas Náuticas, Despachantes Marítimos e Marinas com conformidade NORMAM-03/DPC e LGPD.',
       imgSrc: 'assets/screens/base-azimuth.png',
       demoUrl: 'https://base.azimuthnautica.com.br',
       tags: ['SaaS', 'CRM', 'Náutica']
@@ -74,6 +74,13 @@ export class ProjectsComponent {
       description: 'Ferramenta de disciplina operacional para traders: controle emocional, proteção de capital e execução de plano.',
       imgSrc: 'assets/screens/Trading-Discipline.png',
       demoUrl: 'https://play.google.com/store/apps/details?id=br.com.tradingplan.tradingmindset',
+      tags: ['Android', 'Produtividade', 'Trading']
+    },
+    {
+      title: 'Tarot Trader',
+      description: 'Ferramenta de disciplina operacional para traders: controle emocional, proteção de capital e execução de plano.',
+      imgSrc: 'assets/screens/tarot-trader.png',
+      demoUrl: 'https://play.google.com/store/apps/details?id=br.com.tradingplan.tarot_trader',
       tags: ['Android', 'Produtividade', 'Trading']
     },
     {
