@@ -21,8 +21,7 @@ export class ExperienceComponent {
       details: [
         'Arquitetura e desenvolvimento de ecossistema SaaS com IA.',
         'Ciclo completo: arquitetura de software e IA, desenvolvimento Full Stack, banco de dados, infraestrutura.',
-        'Integração com múltiplos modelos de IA e documentação técnica.',
-        'Produtos: MyTrading.Life, MyTrading Tools, KDG Labs Cockpit, Wikipreta.'
+        'Integração com múltiplos modelos de IA e documentação técnica.'
       ]
     },
     {

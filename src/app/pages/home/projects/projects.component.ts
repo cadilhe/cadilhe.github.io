@@ -20,6 +20,13 @@ export class ProjectsComponent {
       tags: ['SaaS', 'IA', 'Trading']
     },
     {
+      title: 'Azimuth Base',
+      description: 'Operação Completa para Escolas Náuticas, Despachantes e Marinas.',
+      imgSrc: 'assets/screens/base-azimuth.png',
+      demoUrl: 'https://base.azimuthnautica.com.br',
+      tags: ['SaaS', 'CRM', 'Náutica']
+    },
+    {
       title: 'MyQuant Trader',
       description: 'Inteligência quantitativa de mercado — GEX, opções, fluxo institucional e correlações macro para Ouro, Hang Seng, S&P 500 e Nasdaq-100.',
       imgSrc: 'assets/screens/my-quant-pro.png',
@@ -52,7 +59,7 @@ export class ProjectsComponent {
       title: 'Guia de Futuros dos EUA',
       description: 'O guia definitivo para traders que querem operar commodities, moedas e índices no mercado mais líquido do mundo.',
       imgSrc: 'assets/screens/guia-de-futuros.png',
-      demoUrl: 'https://tradingplan.com.br/pv/guia/',
+      demoUrl: 'https://tradingplan.com.br/guia-futuros/',
       tags: ['Ebook', 'Trading', 'Conhecimento']
     },
     {
